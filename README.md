@@ -21,24 +21,3 @@
 I believe great technology starts with curiosity, creativity and the willingness to keep learning.
 
 Fun Fact: Behind every great application is a developer who probably spent hours fixing one tiny semicolon! 😉
-
-🌐 Socials:
-
-email
-
-💻 Tech Stack:
-
-C C# C++ Python PowerShell TypeScript Java HTML5 PHP Kotlin JavaScript OpenGL React Next JS NodeJS MySQL Pandas NumPy Matplotlib TensorFlow Cisco Airbnb Zigbee nVIDIA Power Bi Arduino
-
-📊 GitHub Stats:
-
-<br/>
-<br/>
-
-
-
----
-
-
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
